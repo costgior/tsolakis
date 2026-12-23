@@ -106,7 +106,7 @@ h3 { font-family: var(--display); font-weight: 400; font-size: clamp(23px, 2.1vw
 .hero__act { position: relative; z-index: 2; margin-top: auto; height: var(--floor); display: flex; flex-direction: column; justify-content: center; gap: clamp(12px, 2svh, 20px); margin-left: 50%; }
 .hero__act p { font-size: clamp(18px, 1.35vw, 22px); font-weight: 500; line-height: 1.45; max-width: 24em; }
 .acts { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 26px; }
-.hero__doc { position: absolute; z-index: 1; left: 0; bottom: 0; width: min(46vw, 73svh, 811px); }
+.hero__doc { position: absolute; z-index: 1; left: 0; bottom: 0; width: min(46vw, 73svh, 811px); --fade: linear-gradient(to bottom, #000 66%, rgb(0 0 0 / .86) 74%, rgb(0 0 0 / .5) 85%, rgb(0 0 0 / .14) 95%, transparent); -webkit-mask-image: var(--fade); mask-image: var(--fade); }
 
 .pull { display: flex; align-items: center; gap: 16px; font-weight: 600; font-size: 16px; }
 .pull[hidden] { display: none; }
@@ -389,7 +389,7 @@ details > p { padding-bottom: 28px; max-width: 40em; }
   .brand b { font-size: 16px; }
   .mark { width: 36px; height: 36px; }
 
-  .hero { --floor: 0px; background: linear-gradient(to bottom, var(--pink) 0 calc(100% - 400px), var(--tang) calc(100% - 400px)); }
+  .hero { --floor: 0px; background: linear-gradient(to bottom, var(--pink) 0 calc(100% - 470px), var(--tang) calc(100% - 470px)); }
   .hero__in { min-height: 0; padding-top: 14px; }
   .hero__say { font-size: min(14.7vw, 120px); }
   .hero__say .word:nth-of-type(3) { margin-left: 0; }
