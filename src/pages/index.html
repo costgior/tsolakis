@@ -1,0 +1,152 @@
+<!--{
+  "title": "Ορθοδοντικός Λάρισα και Φάρσαλα | Κωνσταντίνος Ι. Τσολάκης",
+  "description": "Σιδεράκια και διάφανοι νάρθηκες για παιδιά, εφήβους και ενήλικες. Ιατρεία στη Λάρισα (Ασκληπιού 21) και στα Φάρσαλα (Αχιλλέως 8). Τηλ. 2410 533 198.",
+  "page": "var(--pink)",
+  "theme": "#F9BAC8",
+  "body": "home"
+}-->
+<section class="hero" data-hero>
+  <div class="wrap hero__in">
+    <h1>
+      <span class="hero__say" data-hero-word>Όλα μπαίνουν στη σειρά.</span>
+      <span class="hero__who">Κωνσταντίνος Ι. Τσολάκης, ειδικός ορθοδοντικός σε Λάρισα και Φάρσαλα.</span>
+    </h1>
+    <div class="hero__act">
+      <p>Σιδεράκια και διάφανοι νάρθηκες για παιδιά, εφήβους και ενήλικες.</p>
+      <div class="acts">
+        <a class="btn btn--big" href="epikoinonia.html#rantevou">Κλείστε ραντεβού</a>
+        <a class="tel" href="tel:+302410533198">{{phoneIcon}}2410 533 198</a>
+      </div>
+      <label class="pull" data-pull hidden>
+        <span>Τραβήξτε το σύρμα</span>
+        <input type="range" min="0" max="100" value="100" step="0.5" aria-label="Ισιώστε τα γράμματα του τίτλου">
+      </label>
+    </div>
+    <img class="hero__doc" src="assets/img/tsolakis.webp" width="811" height="769" alt="Ο ορθοδοντικός Κωνσταντίνος Τσολάκης χαμογελά" fetchpriority="high">
+  </div>
+</section>
+
+<section class="stage" data-stage data-mode="metal">
+  <div class="wrap">
+    <div class="stage__head">
+      <h2>Τι θα φορέσουν τα δόντια σας;</h2>
+      <label class="tryname" data-tryname hidden>
+        <span>Δοκιμάστε το στο όνομά σας</span>
+        <input type="text" maxlength="11" placeholder="χαμόγελο" autocomplete="off" spellcheck="false">
+      </label>
+    </div>
+    <div class="stage__mouth" data-mouth aria-hidden="true">
+      <div class="plate"></div>
+      <div class="stage__word" data-stage-word>χαμόγελο</div>
+    </div>
+    <div class="stage__tabs" role="tablist" aria-label="Θεραπείες">
+      <button role="tab" type="button" id="t-metal" aria-controls="p-metal" aria-selected="true" data-mode="metal">Μεταλλικά σιδεράκια</button>
+      <button role="tab" type="button" id="t-clear" aria-controls="p-clear" aria-selected="false" tabindex="-1" data-mode="clear">Διάφανα σιδεράκια</button>
+      <button role="tab" type="button" id="t-aligner" aria-controls="p-aligner" aria-selected="false" tabindex="-1" data-mode="aligner">Διάφανοι νάρθηκες</button>
+      <button role="tab" type="button" id="t-lingual" aria-controls="p-lingual" aria-selected="false" tabindex="-1" data-mode="lingual">Γλωσσική τεχνική</button>
+      <button role="tab" type="button" id="t-plate" aria-controls="p-plate" aria-selected="false" tabindex="-1" data-mode="plate">Κινητές συσκευές</button>
+    </div>
+    <div class="stage__panels">
+      <div role="tabpanel" id="p-metal" aria-labelledby="t-metal" class="panel">
+        <h3 class="panel__t">Μεταλλικά σιδεράκια</h3>
+        <p>Τα κλασικά σιδεράκια. Δίνουν άριστα αποτελέσματα και συντομεύουν τον χρόνο της θεραπείας. Τα λαστιχάκια τους αλλάζουν χρώμα σε κάθε επίσκεψη.</p>
+        <dl><div><dt>Φαίνονται</dt><dd>Ναι, στο χρώμα που θα διαλέξετε</dd></div><div><dt>Βγαίνουν</dt><dd>Όχι</dd></div></dl>
+        <fieldset class="ties" data-ties hidden>
+          <legend>Διαλέξτε λαστιχάκια</legend>
+          <label><input type="radio" name="tie" value="mix" checked><span class="tie tie--mix"></span><span class="sr">Ανάμεικτα</span></label>
+          <label><input type="radio" name="tie" value="var(--tang)"><span class="tie" style="--c:var(--tang)"></span><span class="sr">Πορτοκαλί</span></label>
+          <label><input type="radio" name="tie" value="var(--lime)"><span class="tie" style="--c:var(--lime)"></span><span class="sr">Λάιμ</span></label>
+          <label><input type="radio" name="tie" value="var(--sky)"><span class="tie" style="--c:var(--sky)"></span><span class="sr">Γαλάζιο</span></label>
+          <label><input type="radio" name="tie" value="var(--pink)"><span class="tie" style="--c:var(--pink)"></span><span class="sr">Ροζ</span></label>
+          <label><input type="radio" name="tie" value="#fff"><span class="tie" style="--c:#fff"></span><span class="sr">Λευκό</span></label>
+        </fieldset>
+      </div>
+      <div role="tabpanel" id="p-clear" aria-labelledby="t-clear" class="panel">
+        <h3 class="panel__t">Διάφανα σιδεράκια</h3>
+        <p>Ίδια λογική με τα μεταλλικά, με διάφανα σύρματα και διάφανα λαστιχάκια. Τα επιλέγουν συνήθως ενήλικες που δεν θέλουν να φαίνεται το μέταλλο.</p>
+        <dl><div><dt>Φαίνονται</dt><dd>Λίγο, από κοντά</dd></div><div><dt>Βγαίνουν</dt><dd>Όχι</dd></div></dl>
+      </div>
+      <div role="tabpanel" id="p-aligner" aria-labelledby="t-aligner" class="panel">
+        <h3 class="panel__t">Διάφανοι νάρθηκες</h3>
+        <p>Μια σειρά από νάρθηκες που μετακινούν τα δόντια λίγο λίγο. Ταιριάζουν κυρίως σε ήπια προβλήματα. Στα πιο σύνθετα συνδυάζονται με διάφανα σιδεράκια ή με τη γλωσσική τεχνική.</p>
+        <dl><div><dt>Φαίνονται</dt><dd>Σχεδόν καθόλου</dd></div><div><dt>Βγαίνουν</dt><dd>Ναι, εύκολα και γρήγορα</dd></div></dl>
+      </div>
+      <div role="tabpanel" id="p-lingual" aria-labelledby="t-lingual" class="panel">
+        <h3 class="panel__t">Γλωσσική τεχνική</h3>
+        <p>Τα σιδεράκια κολλούν στην πίσω πλευρά των δοντιών. Γίνεται μόνο σε ενήλικες, κοστίζει περισσότερο από τις άλλες τεχνικές και μπορεί να επηρεάσει την ομιλία.</p>
+        <dl><div><dt>Φαίνονται</dt><dd>Όχι, είναι από μέσα</dd></div><div><dt>Βγαίνουν</dt><dd>Όχι</dd></div></dl>
+        <button class="btn btn--line" type="button" data-flip hidden>Δείτε από μπροστά</button>
+      </div>
+      <div role="tabpanel" id="p-plate" aria-labelledby="t-plate" class="panel">
+        <h3 class="panel__t">Κινητές συσκευές</h3>
+        <p>Ανοίγουν χώρο και βοηθούν τις γνάθους να αναπτυχθούν σωστά πριν μπουν σιδεράκια. Χρησιμοποιούνται και μετά, για να μείνουν τα δόντια στη θέση τους.</p>
+        <dl><div><dt>Φαίνονται</dt><dd>Μόνο το σύρμα μπροστά</dd></div><div><dt>Βγαίνουν</dt><dd>Ναι, για το βούρτσισμα</dd></div></dl>
+      </div>
+      <a class="more" href="therapeies.html">Συγκρίνετε τις θεραπείες</a>
+    </div>
+  </div>
+</section>
+
+<section class="ages">
+  <div class="wrap"><h2>Ορθοδοντική από πέντε ετών</h2></div>
+  <ol class="ages__list">
+    <li><a class="age" style="--c:var(--lime)" href="ilikies.html#paidia"><span class="age__n">Παιδιά</span><span class="age__p">Από 5 έως 11 ετών. Όσο το πρόσωπο αναπτύσσεται, διορθώνουμε τις γνάθους. Έτσι στην εφηβεία μένουν λιγότερα να γίνουν.</span></a></li>
+    <li><a class="age" style="--c:var(--pink)" href="ilikies.html#efivoi"><span class="age__n">Έφηβοι</span><span class="age__p">Μπαίνουν στη θέση τους τα μόνιμα δόντια, με εξαγωγές ή χωρίς. Τα κενά κλείνουν μέχρι το τέλος.</span></a></li>
+    <li><a class="age" style="--c:var(--yellow)" href="ilikies.html#enilikes"><span class="age__n">Ενήλικες</span><span class="age__p">Πρώτα ελέγχουμε δόντια και ούλα. Μετά διαλέγουμε τεχνική, και διακριτική αν το θέλετε.</span></a></li>
+  </ol>
+</section>
+
+<section class="doc">
+  <div class="doc__pic"><img src="assets/img/omilia.webp" width="1268" height="1205" loading="lazy" alt="Ο Κωνσταντίνος Τσολάκης σε ομιλία του για τη διεύρυνση της άνω γνάθου"></div>
+  <div class="doc__txt">
+    <h2>Ορθοδοντικός με ειδίκευση στις ΗΠΑ</h2>
+    <p>Ο Κωνσταντίνος Ι. Τσολάκης ειδικεύτηκε στο Case Western Reserve University. Έχει Master of Science in Dentistry και μεταδιδακτορική εκπαίδευση στην ορθοδοντική.</p>
+    <a class="more" href="iatreia.html#giatros">Γνωρίστε τον γιατρό</a>
+  </div>
+</section>
+
+<section class="rooms" data-rooms>
+  <div class="wrap">
+    <h2>Δύο ιατρεία, ούτε ένας γκρίζος τοίχος</h2>
+    <div class="rooms__grid">
+      <figure class="room room--a"><img src="assets/img/larisa-anamoni.webp" width="1600" height="1066" loading="lazy" alt="Αίθουσα αναμονής στη Λάρισα: κόκκινος καναπές κάτω από πολύχρωμα γράμματα «We love your smile»"></figure>
+      <div class="rooms__side rooms__side--a">
+        <figure class="room"><img src="assets/img/larisa-edres.webp" width="920" height="678" loading="lazy" alt="Δύο ορθοδοντικές έδρες με πορτοκαλί καθίσματα μπροστά σε πορτοκαλί και ροζ τοίχο"></figure>
+        <div class="room__txt">
+          <h3>Λάρισα</h3>
+          <p>Ασκληπιού 21, γωνία με Κούμα, 3ος όροφος. Τρεις έδρες, ενδοστοματικές κάμερες και ψηφιακός ορθοπαντομογράφος.</p>
+          <a class="tel" href="tel:+302410533198">{{phoneIcon}}2410 533 198</a>
+        </div>
+      </div>
+      <div class="rooms__side rooms__side--b">
+        <div class="room__txt">
+          <h3>Φάρσαλα</h3>
+          <p>Αχιλλέως 8, γωνία με Καναδά, 1ος όροφος. Δύο έδρες σε πλήρως ανακαινισμένο χώρο.</p>
+          <a class="tel" href="tel:+302491028003">{{phoneIcon}}24910 28003</a>
+        </div>
+        <figure class="room"><img src="assets/img/farsala-kanapes.webp" width="720" height="960" loading="lazy" alt="Καναπές αναμονής με καπιτονέ πλάτη σε πορτοκαλί, κόκκινο και λαδί"></figure>
+      </div>
+      <figure class="room room--b"><img src="assets/img/farsala-pinakas.webp" width="720" height="960" loading="lazy" alt="Πράσινος τοίχος με πίνακα ενός παιδιού με πεταλούδες στα μαλλιά, πάνω από πολύχρωμα συρτάρια"></figure>
+      <figure class="room room--c"><img src="assets/img/farsala-edra.webp" width="720" height="960" loading="lazy" alt="Οδοντιατρική έδρα με ασπρόμαυρο πιε-ντε-πουλ κάλυμμα μπροστά σε ροζ τοίχο"></figure>
+    </div>
+    <a class="more" href="iatreia.html">Δείτε όλους τους χώρους</a>
+  </div>
+</section>
+
+<section class="visit" data-visit>
+  <div class="wrap">
+    <h2>Τι γίνεται στην πρώτη επίσκεψη</h2>
+    <div class="visit__run">
+      <svg class="visit__wire" aria-hidden="true"><path class="wire-edge" pathLength="1"/><path class="wire" pathLength="1"/></svg>
+      <ol class="visit__steps">
+        <li><h3>Εξέταση</h3><p>Ο γιατρός βλέπει δόντια, ούλα και γνάθους και ακούει τι σας ενοχλεί.</p></li>
+        <li><h3>Πανοραμική</h3><p>Ψηφιακή ακτινογραφία μέσα στο ιατρείο της Λάρισας. Τη βλέπετε αμέσως στην οθόνη.</p></li>
+        <li><h3>Παραδείγματα</h3><p>Σας δείχνουμε φωτογραφίες από θεραπείες που έχουν ήδη ολοκληρωθεί.</p></li>
+        <li><h3>Σχέδιο</h3><p>Φεύγετε ξέροντας τι προτείνουμε και για ποιον λόγο.</p></li>
+      </ol>
+    </div>
+    <a class="more" href="proti-episkepsi.html">Πώς να ετοιμαστείτε</a>
+  </div>
+</section>
+
+{{booking}}

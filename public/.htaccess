@@ -1,0 +1,39 @@
+# Apache, όπως στον σημερινό server του tsolakisbraces.gr
+ErrorDocument 404 /404.html
+Options -Indexes
+
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  <FilesMatch "\.(woff2|webp|svg|png|jpg)$">
+    Header set Cache-Control "public, max-age=31536000"
+  </FilesMatch>
+  <FilesMatch "\.(css|js)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+</IfModule>
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml application/xml
+</IfModule>
+
+# Παλιές διευθύνσεις του WordPress → νέες σελίδες
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^services/metal-braces/?$ /therapeies.html#metallika [R=301,L,NE]
+RewriteRule ^services/mouth-guard/?$ /therapeies.html#kinites [R=301,L,NE]
+RewriteRule ^services/invisible-techniques/orthodontics/?$ /therapeies.html#narthikes [R=301,L,NE]
+RewriteRule ^services/invisible-techniques/clear-braces/?$ /therapeies.html#diafana [R=301,L,NE]
+RewriteRule ^services/invisible-techniques/external-braces/?$ /therapeies.html#glossiki [R=301,L,NE]
+RewriteRule ^services(/.*)?$ /therapeies.html [R=301,L]
+RewriteRule ^practice/?$ /iatreia.html [R=301,L]
+RewriteRule ^orthodontists-farsala/?$ /iatreia.html#farsala [R=301,L,NE]
+RewriteRule ^contact/?$ /epikoinonia.html [R=301,L]
+RewriteRule ^cases/a-phase/?$ /ilikies.html#paidia [R=301,L,NE]
+RewriteRule ^cases/kids(/.*)?$ /ilikies.html#efivoi [R=301,L,NE]
+RewriteRule ^cases/adults(/.*)?$ /ilikies.html#enilikes [R=301,L,NE]
+RewriteRule ^cases/χειρουργική-στόματος(/.*)?$ /ilikies.html#laser [R=301,L,NE]
+RewriteRule ^cases(/.*)?$ /ilikies.html [R=301,L]
+RewriteRule ^διεύρυνση-της-άνω-γνάθου /arthro-dievrynsi-ano-gnathou.html [R=301,L]
+RewriteRule ^η-ορθοδοντική-θεραπεία-αυξάνεται /arthro-orthodontiki-enilikon.html [R=301,L]
+RewriteRule ^(orthodontika-nea|category|tag|wear-invisible-braces|when-your-orthodontist)(.*)$ /arthra.html [R=301,L]
+</IfModule>
